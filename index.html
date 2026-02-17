@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body >
+    <nav class="navbar" >
+         <!-- Left Section -->
+        <div class="nav-left">
+            <i class="fa-solid fa-bars" id="menu-btn"></i>
+            <div class="logo" title="YouTube Home">
+                <img src="./assets/image.png" width="30px">
+                <span class="logo-text">YouTube</span>
+            </div>
+        </div>
+    <!-- search bar -->
+    <div class="nav-center" >
+        <div class="search-box" title="Search">
+            <i class="fa-solid fa-magnifying-glass search-left"></i>
+            <input type="text" placeholder="Search" class="search-input">
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>    
+        </div>
+
+        <button class="speaker" title="Search with your voice">
+            <i class="fa-solid fa-microphone"></i>
+        </button>
+    </div> 
+    <!-- right navbar -->
+        <div class="dots">
+            <button class="btn2"><i class="fa-solid fa-plus"></i><strong>Create</strong></button>
+           <i class="fa-regular fa-bell" title="Notifications"></i>
+           <i class="fa-regular fa-circle-user"></i>
+        </div>
+    </nav>
+
+    
+
+    <!-- Main Content -->
+
+<div class="layout">
+
+   <aside class="sidebar" id="sidebar">
+
+ <!-- Always visible -->
+    <div class="side-item" title="Home">
+        <i class="fa-solid fa-house"></i>
+        <span class="label" title="Home">Home</span>
+    </div>
+
+    <div class="side-item" title="Shorts">
+        <i class="fa-solid fa-bolt"></i>
+        <span class="label" >Shorts</span>
+    </div>
+
+    <div class="side-item" title="Subscriptions">
+        <i class="fa-regular fa-square-caret-right"></i>
+        <span class="label">Subscriptions</span>
+    </div>
+
+    <div class="side-item" title="You">
+        <i class="fa-regular fa-circle-user"></i>
+        <span class="label">You</span>
+    </div>
+
+
+<div class="extra-section">
+
+<hr>
+<!-- Subscriptions -->
+<p class="section-title" title="Subscriptions">Subscriptions</p>
+
+<div class="side-item" title="OnlineStudy4u">
+    <img src="https://i.pravatar.cc/30?img=1" class="channel-icon">
+    <span>OnlineStudy4u</span>
+</div>
+
+<div class="side-item" title="Raw Talks With VK">
+    <img src="https://i.pravatar.cc/30?img=2" class="channel-icon">
+    <span>Raw Talks With VK</span>
+</div>
+
+<div class="side-item" title="Geethanvitha">
+    <img src="https://i.pravatar.cc/30?img=3" class="channel-icon">
+    <span>Geethanvitha</span>
+</div>
+
+<hr>
+
+<!-- YOU SECTION -->
+<p class="section-title" title="You">You</p>
+
+<div class="side-item" title="History"><i class="fa-solid fa-clock-rotate-left" ></i><span>History</span></div>
+<div class="side-item" title="Playlists"><i class="fa-solid fa-list" ></i><span>Playlists</span></div>
+<div class="side-item" title="Watch Later"><i class="fa-regular fa-clock" ></i><span>Watch Later</span></div>
+<div class="side-item" title="Liked Videos"><i class="fa-regular fa-thumbs-up" ></i><span>Liked videos</span></div>
+
+<div id="youMore" style="display:none;">
+    <div class="side-item" title="Your Videos"><i class="fa-solid fa-video"></i><span>Your videos</span></div>
+    <div class="side-item" title="Downloads"><i class="fa-solid fa-download"></i><span>Downloads</span></div>
+    <div class="side-item" title="Courses"><i class="fa-solid fa-graduation-cap"></i><span>Courses</span></div>
+</div>
+
+<div class="side-item" onclick="toggleYou()" id="youBtn" title="Show More">
+    <i class="fa-solid fa-angle-down"></i>
+    <span>Show more</span>
+</div>
+
+<hr>
+
+<!-- Explore -->
+<p class="section-title" title="Explore">Explore</p>
+
+<div class="side-item" title="Shopping"><i class="fa-solid fa-bag-shopping"></i><span>Shopping</span></div>
+<div class="side-item" title="Music"><i class="fa-solid fa-music"></i><span>Music</span></div>
+<div class="side-item" title="Films"><i class="fa-solid fa-film"></i><span>Films</span></div>
+
+<div id="exploreMore" style="display:none;">
+    <div class="side-item" title="Live"><i class="fa-solid fa-broadcast-tower"></i><span>Live</span></div>
+    <div class="side-item" title="Gaming"><i class="fa-solid fa-gamepad"></i><span>Gaming</span></div>
+    <div class="side-item" title="News"><i class="fa-solid fa-newspaper"></i><span>News</span></div>
+</div>
+
+<div class="side-item" onclick="toggleExplore()" id="exploreBtn" title="Show More">
+    <i class="fa-solid fa-angle-down"></i>
+    <span>Show more</span>
+</div>
+
+<hr>
+
+<!-- Bottom -->
+<div class="side-item" title="Settings"><i class="fa-solid fa-gear"></i><span>Settings</span></div>
+<div class="side-item" title="Report History"><i class="fa-regular fa-flag"></i><span>Report history</span></div>
+<div class="side-item" title="Help"><i class="fa-regular fa-circle-question"></i><span>Help</span></div>
+<div class="side-item" title="Send Feedback"><i class="fa-regular fa-comment-dots"></i><span>Send feedback</span></div>
+
+
+    <div class="footer-links">
+
+  <p>
+    <a href="https://about.youtube/" >About</a>
+    <a href="https://blog.youtube/" >Press</a>
+    <a href="https://www.youtube.com/howyoutubeworks/copyright/" >Copyright</a>
+    <a href="https://www.youtube.com/t/contact_us/" >Contact us</a>
+    <a href="https://www.youtube.com/creators/" >Creator</a>
+    <a href="https://business.google.com/in/ad-solutions/youtube-ads/" >Advertise</a>
+    <a href="https://developers.google.com/youtube/">Developers</a>
+  </p>
+
+  <p>
+    <a href="https://www.youtube.com/t/terms" >Terms</a>
+    <a href="https://policies.google.com/privacy?hl=en-GB" >Privacy</a>
+    <a href="https://www.youtube.com/howyoutubeworks/our-policies/">Policy & Safety</a>
+    <a href="https://www.youtube.com/howyoutubeworks/?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26utm_medium%3DLeftNav%26utm_campaign%3Dytgen" >How YouTube works</a>
+    <a href="https://www.youtube.com/new" >Test new features</a>
+  </p>
+
+  <p class="copyright">© 2026 Google LLC</p>
+
+</div>
+</div>
+
+</aside>
+
+<div class="page" id="page">
+<!-- Category Bar -->
+<div class="category-bar">
+
+    <button class="scroll-btn left" id="leftBtn" onclick="scrollCats(-300)" title="Previous">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <div class="categories" id="categories">
+        <button class="cat active">All</button>
+        <button class="cat">Music</button>
+        <button class="cat">Ram Charan</button>
+        <button class="cat">Recruitment</button>
+        <button class="cat">Tamil Cinema</button>
+        <button class="cat">Live</button>
+        <button class="cat">Podcasts</button>
+        <button class="cat">Telugu cinema</button>
+        <button class="cat">Mixes</button>
+        <button class="cat">Software Engineering</button>
+        <button class="cat">Indian pop music</button>
+        <button class="cat">Asian Music</button>
+        <button class="cat">Information Technology</button>
+        <button class="cat">HTML</button>
+        <button class="cat">Data Structures</button>
+        <button class="cat">Test</button>
+        <button class="cat">Visual Arts</button>
+        <button class="cat">Recently Uploaded</button>
+        <button class="cat">Watched</button>
+        <button class="cat">New To You</button>
+    </div>
+
+    <button class="scroll-btn right" onclick="scrollCats(300)" title="Next">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+</div>
+
+
+
+<div class="content">
+
+    <!-- Featured row -->
+    <div class="video-grid">
+
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/20762781/pexels-photo-20762781.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Butterfly on Cherry Blossoms</p>
+                <p class="channel">David Wilkowski</p>
+                <p class="views">100k views • 1 day ago</p>
+            </div>
+             <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+            <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+ 
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4
+" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/34215472/pexels-photo-34215472.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Dramatic Close-Up of a Dew-Kissed Calla Lily</p>
+                <p class="channel">Samantha Ebert </p>
+                <p class="views">2.5k views • 1 hour ago</p>
+            </div>
+             <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+            <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/17277818/pexels-photo-17277818.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Black and White Urban Window with Shadows</p>
+                <p class="channel">Muse Asia ✔</p>
+                <p class="views">954k views • 4 days ago</p>
+            </div>
+             <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+            <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+
+
+    </div>
+
+
+    <!-- Shorts Section -->
+    <div class="shorts-section">
+        <div class="shorts-header">
+            <h3><i class="fa-solid fa-bolt"></i> Shorts</h3>
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+        </div>
+
+        <div class="shorts-row">
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/34953133/" type="video/mp4">
+                </video>
+
+                <div class="short-info">
+                    <div>
+                        <p>Aerial Black and White View of Bridge Traffic</p>
+                        <span>9k views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>   
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/7484641/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Video of a Bird</p>
+                        <span>600K views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/15628083/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Time Lapse of a Dramatic Sunset Sky</p>
+                        <span>8.9L views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/34268294/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Nightlife in Shinjuku City, Tokyo, Japan</p>
+                        <span>80k views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/35670975/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Classic Car Journey with Hot Air Balloons</p>
+                        <span>2L views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <br><br>
+
+     <!-- Featured row -->
+    <div class="video-grid">
+
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://www.pexels.com/download/video/35023119/" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/30227582/pexels-photo-30227582.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Macaws Parrots Together</p>
+                <p class="channel">Animal Photography</p>
+                <p class="views">1M views • 1 Year ago</p>
+            </div>
+            <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+            <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>>
+            </div>
+        </div>
+
+        </div>
+    </div>
+ 
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://www.pexels.com/download/video/36008067/" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/33449698/pexels-photo-33449698.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Serene Swans During a Vibrant Sunset</p>
+                <p class="channel">Efrem Efre</p>
+                <p class="views">7M views • 1 month ago</p>
+            </div>
+            <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+            <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://www.pexels.com/download/video/7677477/" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/4334767/pexels-photo-4334767.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Delicious Strawberry-Topped Dessert Delight</p>
+                <p class="channel">Fingertip Orchard ✔</p>
+                <p class="views">15L views • 3 days ago</p>
+            </div>
+             <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+             <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+
+
+    </div>
+
+    <!-- Shorts Section -->
+    <div class="shorts-section">
+        <div class="shorts-header">
+            <h3><i class="fa-solid fa-bolt"></i> Shorts</h3>
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+        </div>
+
+        <div class="shorts-row">
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/36091494/" type="video/mp4">
+                </video>
+
+                <div class="short-info">
+                    <div>
+                        <p>Crowds Gathering at Iconic Pashupatinath Temple</p>
+                        <span>80K views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/34731193/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Sunset Skyline View of Hong Kong Harbour</p>
+                        <span>30L views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/29539139/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Woman Enjoys Snowfall Outside Historical Building</p>
+                        <span>8.2M views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/35547151/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Elegant Arabian Horse in Traditional Decor</p>
+                        <span>7.2L views</span>
+                    </div>
+                   <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="short-card">
+                <video class="short-video" muted loop>
+                    <source src="https://www.pexels.com/download/video/35563360/" type="video/mp4">
+                </video>
+                <div class="short-info">
+                    <div>
+                        <p>Sparrows Perched on Snowy Fence in Winter</p>
+                        <span>4.5K views</span>
+                    </div>
+                    <div class="menu-box">
+                    <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+                    <div class="menu-popup">
+                        <p><i class="fa-solid fa-list"></i> Add to queue</p>
+                        <p><i class="fa-regular fa-face-frown"></i>Not interested</p>
+                        <p><i class="fa-regular fa-comment-dots"></i> Send feedback</p>
+                        <p><i class="fa-regular fa-flag"></i>Report</p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <br><br>
+
+    <!-- Featured row -->
+    <div class="video-grid">
+
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://www.pexels.com/download/video/12815779/" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/34498321/pexels-photo-34498321.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Tropical Palm Trees Against Clear Blue Sky</p>
+                <p class="channel">Nature Talks </p>
+                <p class="views">154k views • 2 weeks ago</p>
+            </div>
+            <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+            <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>>
+            </div>
+        </div>
+
+        </div>
+    </div>
+ 
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://www.pexels.com/download/video/36071657/" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/8113896/pexels-photo-8113896.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Striking Matchsticks Ignite in Series</p>
+                <p class="channel"> Experiment Channel ✔</p>
+                <p class="views">120k views • 1 month ago</p>
+            </div>
+            <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+            <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+
+    <div class="video-card">
+        <div class="thumb-box">
+            <video class="thumbnail" muted loop preload="metadata">
+                <source src="https://www.pexels.com/download/video/29483891/" type="video/mp4">
+            </video>
+            <div class="hover-controls">
+                <span class="mute"><i class="fa-solid fa-volume-xmark"></i></span>
+                <span class="cc"><i class="fa-solid fa-closed-captioning"></i></span>
+            </div>
+            <span class="video-time">0:00</span>
+        </div>
+
+        <div class="video-info">
+            <img src="https://images.pexels.com/photos/29319395/pexels-photo-29319395.jpeg" class="channel-img">
+            <div class="video-text">
+                <p class="title">Vibrant Fruit Market with Tropical Selection</p>
+                <p class="channel"> MNA Vlogs ✔</p>
+                <p class="views">1M views • 3 years ago</p>
+            </div>
+             <div class="menu-box">
+            <i class="fa-solid fa-ellipsis-vertical more-btn"></i>
+            <div class="menu-popup">
+             <p><i class="fa-solid fa-list"></i> Add to queue</p>
+             <p><i class="fa-regular fa-clock"></i> Save to Watch Later</p>
+             <p><i class="fa-solid fa-download"></i> Download</p>
+             <p><i class="fa-solid fa-share"></i> Share</p>
+             <p><i class="fa-regular fa-face-frown"></i> Not interested</p>
+             <p><i class="fa-regular fa-flag"></i> Report</p>
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+
+
+    </div>
+    
+
+<!-- buffer -->
+<div class="scroll-buffer" id="scrollBuffer">
+    <div class="loader"></div>
+</div>
+
+
+</div>
+
+
+
+
+
+
+</div>
+</div>
+
+
+<script>
+const menuBtn = document.getElementById("menu-btn");
+const sidebar = document.getElementById("sidebar");
+const mainContent = document.getElementById("main-content");
+
+menuBtn.onclick = function () {
+    sidebar.classList.toggle("active");
+    mainContent.classList.toggle("active");
+};
+function toggleYou(){
+    const more = document.getElementById("youMore");
+    const btn = document.getElementById("youBtn");
+
+    if(more.style.display === "none"){
+        more.style.display = "block";
+        btn.innerHTML = '<i class="fa-solid fa-angle-up"></i><span>Show fewer</span>';
+    } else {
+        more.style.display = "none";
+        btn.innerHTML = '<i class="fa-solid fa-angle-down"></i><span>Show more</span>';
+    }
+}
+
+function toggleExplore(){
+    const more = document.getElementById("exploreMore");
+    const btn = document.getElementById("exploreBtn");
+
+    if(more.style.display === "none"){
+        more.style.display = "block";
+        btn.innerHTML = '<i class="fa-solid fa-angle-up"></i><span>Show fewer</span>';
+    } else {
+        more.style.display = "none";
+        btn.innerHTML = '<i class="fa-solid fa-angle-down"></i><span>Show more</span>';
+    }
+}
+
+</script>
+<script>
+function scrollCategories(value){
+    document.getElementById("categories").scrollBy({
+        left:value,
+        behavior:"smooth"
+    });
+}
+</script>
+<script>
+const catBox = document.getElementById("categories");
+const leftBtn = document.getElementById("leftBtn");
+
+function scrollCats(val){
+    catBox.scrollBy({
+        left: val,
+        behavior: "smooth"
+    });
+}
+
+/* show left arrow only after scrolling */
+catBox.addEventListener("scroll", () => {
+    if(catBox.scrollLeft > 20){
+        leftBtn.style.visibility = "visible";
+    } else {
+        leftBtn.style.visibility = "hidden";
+    }
+});
+</script>
+<script>
+document.querySelectorAll(".thumbnail").forEach(video => {
+
+    video.addEventListener("mouseenter", () => {
+        video.play();
+    });
+
+    video.addEventListener("mouseleave", () => {
+        video.pause();
+        video.currentTime = 0;
+    });
+
+});
+
+document.querySelectorAll(".short-video").forEach(video => {
+
+    video.addEventListener("mouseenter", () => {
+        video.play();
+    });
+
+    video.addEventListener("mouseleave", () => {
+        video.pause();
+        video.currentTime = 0;
+    });
+
+});
+
+</script>
+<script>
+
+function addPreviewHover(selector){
+    document.querySelectorAll(selector).forEach(video => {
+
+        let hoverTimer;
+
+        video.addEventListener("mouseenter", () => {
+            hoverTimer = setTimeout(() => {
+                video.play();
+            }, 500); // delay like YouTube
+        });
+
+        video.addEventListener("mouseleave", () => {
+            clearTimeout(hoverTimer);
+            video.pause();
+            video.currentTime = 0;
+        });
+
+    });
+
+    document.querySelectorAll(".thumbnail").forEach(video=>{
+    video.addEventListener("mouseenter", () => video.play());
+    video.addEventListener("mouseleave", () => {
+        video.pause();
+        video.currentTime = 0;
+    });
+});
+
+}
+
+addPreviewHover(".thumbnail");
+addPreviewHover(".short-video");
+
+</script>
+<script>
+document.querySelectorAll(".video-card").forEach(card => {
+
+    const video = card.querySelector("video");
+    const muteBtn = card.querySelector(".mute");
+
+    muteBtn.addEventListener("click", (e) => {
+        e.stopPropagation(); // prevents card click interference
+
+        video.muted = !video.muted;
+
+        // change icon
+        muteBtn.innerHTML = video.muted
+            ? '<i class="fa-solid fa-volume-xmark"></i>'
+            : '<i class="fa-solid fa-volume-high"></i>';
+    });
+
+});
+</script>
+<script>
+document.querySelectorAll(".thumbnail").forEach(video => {
+
+    const timeBox = video.parentElement.querySelector(".video-time");
+
+    let hoverTimer;
+
+    // format time mm:ss
+    function formatTime(seconds){
+        const m = Math.floor(seconds / 60);
+        const s = Math.floor(seconds % 60).toString().padStart(2,"0");
+        return `${m}:${s}`;
+    }
+
+    // update remaining time
+    video.addEventListener("timeupdate", () => {
+        const remaining = video.duration - video.currentTime;
+        if(!isNaN(remaining)){
+            timeBox.textContent = formatTime(remaining);
+        }
+    });
+
+    // hover play
+    video.addEventListener("mouseenter", () => {
+        hoverTimer = setTimeout(() => video.play(), 400);
+    });
+
+    // reset on leave
+    video.addEventListener("mouseleave", () => {
+        clearTimeout(hoverTimer);
+        video.pause();
+        video.currentTime = 0;
+        timeBox.textContent = formatTime(video.duration || 0);
+    });
+
+    // set initial duration when metadata loads
+    video.addEventListener("loadedmetadata", () => {
+        timeBox.textContent = formatTime(video.duration);
+    });
+
+});
+</script>
+<script>
+document.querySelectorAll(".more-btn").forEach(btn => {
+    btn.addEventListener("click", function(e){
+        e.stopPropagation();
+
+        // close others
+        document.querySelectorAll(".menu-popup").forEach(menu=>{
+            menu.style.display="none";
+        });
+
+        // open this one
+        const menu = this.nextElementSibling;
+        menu.style.display = "block";
+    });
+});
+
+document.addEventListener("click", function(){
+    document.querySelectorAll(".menu-popup").forEach(menu=>{
+        menu.style.display="none";
+    });
+});
+</script>
+<script>
+let loader = document.querySelector(".loader");
+let isLoading = false;
+
+window.addEventListener("scroll", () => {
+
+    const scrollTop = window.scrollY;
+    const windowHeight = window.innerHeight;
+    const fullHeight = document.body.offsetHeight;
+
+    // when near bottom
+    if(scrollTop + windowHeight >= fullHeight - 150){
+        showBuffer();
+    }
+});
+
+function showBuffer(){
+    if(isLoading) return;
+
+    isLoading = true;
+    loader.style.display = "block";
+
+    // simulate loading (replace with real data load)
+    setTimeout(()=>{
+        loader.style.display = "none";
+        isLoading = false;
+    },1500);
+}
+
+let lastScroll = 0;
+
+window.addEventListener("scroll", () => {
+    let currentScroll = window.scrollY;
+
+    if(currentScroll < lastScroll){
+        showBuffer();   // scrolling up
+    }
+
+    lastScroll = currentScroll;
+});
+
+</script>
+
+
+</body>
+
+
+
+   <script src="https://kit.fontawesome.com/025aa8bc1c.js" crossorigin="anonymous"></script>
+</body>
+</html>
